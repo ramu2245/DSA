@@ -1,0 +1,58 @@
+package com.codegnan.strings;
+
+public class Demo {
+	public static void main(String[] args) {
+		String name1= "capgemini";
+		String name2 ="capgemini";
+		String name3 = "CAPGEMINI";
+		String name4 = "name : %s Age : %d salary : % f Initial :%c";
+		String name5 = new String ("capgemini");
+		String name6 = " ";
+		String name7 = "ramu";
+		String name8 = "ramu padala";
+		String name9 = "ramu ram";
+		
+		System.out.println(name1.charAt(0));		
+		System.out.println(name1.length());	
+		System.out.println(name1.charAt(8));
+		System.out.println(name1.codePointAt(1));
+		System.out.println(name1.codePointBefore(1));
+		System.out.println(name1.codePointCount(1,4 ));
+		System.out.println(name1.compareTo(name2));
+		System.out.println(name1.concat("india"));
+		System.out.println(name1.contains("mini"));
+		System.out.println(name3.codePointAt(1));
+		System.out.println(name1.contentEquals(name2));
+		System.out.println(name1.endsWith("k"));
+		System.out.println(name1.equals(name2));
+		System.out.println(name1.equalsIgnoreCase(name3));
+		System.out.println(name4.formatted("ramu", 23, 98745.98, 'p'));
+		System.out.println(name1.hashCode());
+		System.out.println(name1);
+		System.out.println(name1.indent(3));
+		System.out.println(name1.indexOf('c'));
+		System.out.println(name1.indexOf("mini"));			
+		System.out.println(name1.indexOf("ini", 4));
+		
+		System.out.println(name1.indexOf('i',3));
+		System.out.println(name5.intern()==name1);
+		System.out.println(name6.isBlank());
+		System.out.println(name6.isEmpty());
+		System.out.println(name1.lastIndexOf('i'));
+		System.out.println(name7.matches("[a-z]+"));
+		
+		System.out.println(name1.offsetByCodePoints(1, 4));
+		System.out.println(name1.regionMatches(0, name9, 0, 6));
+		System.out.println(name1.repeat(5));
+		System.out.println(name1.replace('c', 's'));
+		System.out.println(name1.replace("mini", "ramu"));
+		System.out.println(name1.replaceFirst(name1, "welcome"));
+		System.out.println(name1.startsWith("mini"));
+
+
+
+
+
+	}
+
+}
